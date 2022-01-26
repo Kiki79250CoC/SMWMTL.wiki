@@ -1,4 +1,3 @@
-# Custom title formatting codes
 The **Custom title formatting codes** are little samples that can add some informations about SMWMTL in the title bar.
 ![](https://github.com/Kiki79250CoC/SMWMTL/blob/411221161f597c6f2b99daa84183a83f61e44e60/Releases/Images/Wiki/Custom%20text%20formatting%20codes/01%20-%20CustomText.png)
 
