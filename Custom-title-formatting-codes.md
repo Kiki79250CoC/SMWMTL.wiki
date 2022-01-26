@@ -10,10 +10,10 @@ This text can be defined in the App Settings (**Settings > Appearance > Other Ap
 
 | Code | Meaning                 | Output                                                  | Available in SMWMTL Version...   |
 |------|-------------------------|---------------------------------------------------------|----------------------------------|
-| $RS  | Release Type            | Stable, Stable LTS, Alpha, Beta, Release Candidate      | 2.1x (Québec) / 2.2x (Montréal)  |
-| $MV  | Major Version           | 2.16                                                    | 2.1x (Québec) / 2.2x (Montréal)  |
-| $BN  | Build Number            | 1201.60                                                 | 2.1x (Québec) / 2.2x (Montréal)  |
-| $CV  | Complete Version        | 2.16.1201.60-rv6bld-01                                  | 2.1x (Québec) / 2.2x (Montréal)  |
+| $RS  | Release Type            | Stable, Stable LTS, Alpha, Beta, Release Candidate      | 2.1x (Québec)<br />2.2x (Montréal)  |
+| $MV  | Major Version           | 2.16                                                    | 2.1x (Québec)<br />2.2x (Montréal)  |
+| $BN  | Build Number            | 1201.60                                                 | 2.1x (Québec)<br />2.2x (Montréal)  |
+| $CV  | Complete Version        | 2.16.1201.60-rv6bld-01                                  | 2.1x (Québec)<br />2.2x (Montréal)  |
 |      |                         |                                                         |                                  |
 | $BD  | Build Date Day          | 15                                                      | 2.1x (Québec)                    |
 | $BDD | Build Date Day          | 15                                                      | 2.2x (Montréal)                  |
@@ -26,7 +26,7 @@ This text can be defined in the App Settings (**Settings > Appearance > Other Ap
 | $BDC | Combined compile date   | 150122                                                  | 2.2x (Montréal)                  |
 |      |                         |                                                         |                                  |
 | $ABS | App build string        | SMWMTL_Québec_2.16.1201.60_rv6bld-01_x64_150122 (2.16)  | 2.2x (Montréal)                  |
-| $CN  | Codename                | Québec (2.1x) // Montréal (2.2x)                        | 2.1x (Québec) / 2.2x (Montréal)  |
+| $CN  | Codename                | Québec (2.1x) // Montréal (2.2x)                        | 2.1x (Québec)<br />2.2x (Montréal)  |
 
 ## Example (SMWMTL 2.16)
 
