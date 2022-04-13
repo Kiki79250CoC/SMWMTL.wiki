@@ -1,4 +1,4 @@
-The **Custom title formatting codes** are little samples that can add some informations about SMWMTL in the title bar.
+The **Custom title formatting codes** are little adaptative values that can add some informations about SMWMTL in the title bar.
 ![](https://github.com/Kiki79250CoC/SMWMTL/blob/411221161f597c6f2b99daa84183a83f61e44e60/Releases/Images/Wiki/Custom%20text%20formatting%20codes/01%20-%20CustomText.png)
 
 This text can be defined in the App Settings (**Settings > Appearance > Other Appearance Options**)
@@ -6,7 +6,7 @@ This text can be defined in the App Settings (**Settings > Appearance > Other Ap
 ![](https://github.com/Kiki79250CoC/SMWMTL/blob/95d48f0e37adcd30ca6c27a16a02197ca1cadf61/Releases/Images/Wiki/Custom%20text%20formatting%20codes/02%20-%20Settings.png)
 
 ## Codes List
-*(Output informations are provided from Releases 2.16 and 2.20 Beta of SMWMTL)*
+*(Output informations are provided from Releases 2.16 and 2.20 of SMWMTL)*
 
 | Code | Meaning                 | Output                                                  | Available in SMWMTL                 |
 |------|-------------------------|---------------------------------------------------------|-------------------------------------|
@@ -20,13 +20,13 @@ This text can be defined in the App Settings (**Settings > Appearance > Other Ap
 | $BM  | Build Date Month        | 01 (01 for January)                                     | 2.1x (Québec)                       |
 | $BDM | Build Date Month        | 01 (01 for January)                                     | 2.2x (Montréal)                     |
 | $BY  | Build Date Year         | 2022                                                    | 2.1x (Québec)                       |
-| $BDY | Build Date Year         | ex: 2022                                                | 2.2x (Montréal)                     |
+| $BDY | Build Date Year         | 2022                                                    | 2.2x (Montréal)                     |
 | $BDV | Build Date Verbose      | 15 January 2022                                         | 2.2x (Montréal)                     |
 | $CB  | Combined compile date   | 150122                                                  | 2.1x (Québec)                       |
 | $BDC | Combined compile date   | 150122                                                  | 2.2x (Montréal)                     |
 |      |                         |                                                         |                                     |
 | $ABS | App build string        | SMWMTL_Québec_2.16.1201.60_rv6bld-01_x64_150122 (2.16)  | 2.2x (Montréal)                     |
-| $CN  | Codename                | Québec (2.1x) // Montréal (2.2x)                        | 2.1x (Québec)<br />2.2x (Montréal)  |
+| $CN  | Codename                | Québec                                                  | 2.1x (Québec)<br />2.2x (Montréal)  |
 
 ## Example (SMWMTL 2.16)
 
