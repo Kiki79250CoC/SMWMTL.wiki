@@ -4,7 +4,7 @@ On the above list, you can choose the section you want to use SMWMTL or get help
 
 |Summary|
 |-------|
-| 1. [UI overview](#ui-overview)<br>2. [Configure Applications & Other additional features](#configure-applications--other-additional-features) |
+| 1. [UI overview](#ui-overview)<br>2. [Configure Applications & Other additional features](#configure-applications--other-additional-features)<br>3. [Update SMWMTL](#updating-smwmtl) |
 
 ## UI overview
 
@@ -107,3 +107,14 @@ The application UI is intuitive and easy to apprehand, with your applications on
 - ***PIXI:*** Executable of "Configurator" is also requested for access it via SMWMTL. You can not provide it, but I recommand to put them both.
 - ***SMWENI and SMWENE :*** Even that those two applications are independant, I recommand to put them both.
 - ***PetiteMM and UberASM :*** those two applications are located only from their parent folders
+
+
+***
+
+
+## Updating SMWMTL
+SMWMTL embed his own update system, which allows to search updates and automatically download and install it (if you enable those options).
+
+In SMWMTL 2.20, this update system (named SMWMTL_Update) is present in his 3rd major version, adding the ability to updating silently your application, and automatically installing the update if you start it manually, instead of just opening the installer and need a human intervention to update the program.
+
+![](https://github.com/Kiki79250CoC/SMWMTL/blob/ba985f7761044526830c7a63d5e986f94369dc8b/Releases/Images/Wiki/Get%20Started/Wiki.SystemUpdatesNotFound.png)
