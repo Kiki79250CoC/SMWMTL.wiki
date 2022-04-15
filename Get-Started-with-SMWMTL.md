@@ -118,3 +118,5 @@ SMWMTL embed his own update system, which allows to search updates and automatic
 In SMWMTL 2.20, this update system (named SMWMTL_Update) is present in his 3rd major version, adding the ability to updating silently your application, and automatically installing the update if you start it manually, instead of just opening the installer and need a human intervention to update the program.
 
 ![](https://github.com/Kiki79250CoC/SMWMTL/blob/ba985f7761044526830c7a63d5e986f94369dc8b/Releases/Images/Wiki/Get%20Started/Wiki.SystemUpdatesNotFound.png)
+
+SMWMTL_Update is also intrgrated into the entire application, with an update search mechanism at application startup, an automatic silent application update at startup if an update was previously detected and a update detected notification.
